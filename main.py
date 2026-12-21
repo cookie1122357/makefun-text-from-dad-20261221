@@ -1,4 +1,4 @@
-"""Text From Dad entry (v1 draft).
+"""Text From Dad entry (v2 final: Luna-polished plunger/Ford angle, 109 chars).
 
 Writes a single dad-text line to entry.txt in the output directory,
 after checking it fits the contest's 160-character gate.
@@ -7,8 +7,8 @@ after checking it fits the contest's 160-character gate.
 import os
 
 LINE = (
-    "Don't buy avocado toast, save the receipt for taxidermy, and wear "
-    "clean underwear because the paramedics are judging you."
+    "Buy a plunger before brunch, kid. Your toilet's bubbling like my "
+    "old Ford, and I don't jump-start either one."
 )
 
 MAX_CHARS = 160
